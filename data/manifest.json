@@ -1,0 +1,10 @@
+{
+  "release": "gaiadr3.gaia_source (frozen)",
+  "tap": "https://gea.esac.esa.int/tap-server/tap",
+  "adql": "SELECT g.source_id, g.ra, g.dec, g.l, g.b,\n       g.parallax, g.parallax_error, g.pmra, g.pmdec, g.radial_velocity,\n       g.phot_g_mean_mag, g.phot_bp_mean_mag, g.phot_rp_mean_mag, g.bp_rp,\n       g.phot_g_mean_flux_over_error, g.phot_bp_mean_flux_over_error,\n       g.phot_rp_mean_flux_over_error, g.phot_bp_rp_excess_factor,\n       g.ruwe, g.astrometric_chi2_al, g.astrometric_n_good_obs_al,\n       g.visibility_periods_used, g.ipd_frac_multi_peak, g.ipd_gof_harmonic_amplitude,\n       g.non_single_star, g.duplicated_source\nFROM gaiadr3.gaia_source AS g\nWHERE g.parallax >= 10\n  AND g.bp_rp BETWEEN 1.8 AND 3.2\n  AND g.phot_g_mean_mag + 5*LOG10(g.parallax) - 10 BETWEEN 8.0 AND 12.0",
+  "rows": 142527,
+  "file": "data/dr3_box.csv",
+  "sha256": "ef94e3263b885a5a8ac639c48647fc919833c069a4ab5d4dac6854ba21de5352",
+  "fetched_at": "2026-12-03T18:45:13+00:00",
+  "canonicalisation": "sorted by source_id; pandas to_csv float_format=%.17g; LF"
+}

@@ -1,0 +1,87 @@
+{
+ "selection": "clean",
+ "n_stars_colour_range": 42676,
+ "T_obs": 7.941772273242749,
+ "best_hypothesis": {
+  "slope": 0.7,
+  "u0": 10.17,
+  "width": 0.05,
+  "n_in": 1231,
+  "n_exp": 1571.0,
+  "deficit_frac": 0.21642266072565242
+ },
+ "nsim": 1000,
+ "T_null_quantiles": {
+  "50": 3.608014922582245,
+  "90": 4.228302327999083,
+  "95": 4.430470649284214,
+  "99": 4.760783528446311,
+  "99.9": 5.183945014423426
+ },
+ "T_null_max": 5.691894497604697,
+ "T_null_mean": 3.6427565307812046,
+ "T_null_sd": 0.4249640381841295,
+ "p_global_empirical_upper": 0.000999000999000999,
+ "gumbel": {
+  "loc": 3.4436521351498652,
+  "scale": 0.35694455753030707,
+  "p": 3.366169716951668e-06,
+  "z_equiv": 4.501979759757742
+ },
+ "p_gauss_tail_of_null": 2.3415239252757254e-24,
+ "grid": {
+  "slopes": [
+   -0.5,
+   2.0,
+   0.05
+  ],
+  "u0": [
+   9.6,
+   10.8
+  ],
+  "widths": [
+   0.03,
+   0.05,
+   0.08
+  ],
+  "fine_bin": 0.005,
+  "sideband_gap": 0.02,
+  "sideband_len": 0.15
+ },
+ "null": {
+  "jitter_mag": 0.12,
+  "ridge_poly_deg": 5
+ },
+ "combined_null": {
+  "files": [
+   "results\\Tnull_clean.npy",
+   "results\\Tnull_clean_seed101.npy",
+   "results\\Tnull_clean_seed102.npy",
+   "results\\Tnull_clean_seed103.npy",
+   "results\\Tnull_clean_seed104.npy",
+   "results\\Tnull_clean_seed105.npy",
+   "results\\Tnull_clean_seed106.npy",
+   "results\\Tnull_clean_seed107.npy",
+   "results\\Tnull_clean_seed108.npy",
+   "results\\Tnull_clean_seed109.npy"
+  ],
+  "nsim": 10000,
+  "n_ge_Tobs": 0,
+  "p_global_empirical_upper": 9.999000099990002e-05,
+  "z_empirical_lower_bound": 3.7190417463402357,
+  "T_null_max": 6.638789454669597,
+  "T_null_q": {
+   "50": 3.5919496645245816,
+   "95": 4.416727386958203,
+   "99": 4.786604604597355,
+   "99.9": 5.3217801152620305,
+   "99.99": 5.805450489816749
+  },
+  "gumbel_all": {
+   "loc": 3.4351273326800764,
+   "scale": 0.364251590541136,
+   "p": 4.2340852050786346e-06,
+   "z": 4.45299252412439
+  }
+ }
+}
