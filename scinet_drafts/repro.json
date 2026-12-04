@@ -3,6 +3,6 @@
  "kind": "reproduces",
  "outcome": "pass",
  "artifact_independence": "disjoint",
- "log_ref": "https://github.com/<owner>/jao-gap-dr3/blob/<commit>/RESULTS.md",
+ "log_ref": "https://github.com/dzanis-codes/jao-gap-dr3/blob/14cbda0cb85435cd0b9b27dba143228e3a56f854/RESULTS.md",
  "divergence_notes": "Independent implementation written from Jao et al. 2018 (Sec. II, Table 1) before reading the original code; own ADQL, own fetch (chunked, COUNT(*)-verified, 142,527 rows), Poisson-ML Gaussian per strip. Literal selection: 80,720 stars with 9<=M_G<=11 in 1.8<=BP-RP<=3.2 (original: 81,110, all colours). Per-strip decrements 29.5, 27.5, 31.9, 24.7, 27.4, 11.3, 10.4, 13.6% vs original 22.7, 22.7, 29.3, 23.4, 26.6, 10.9, 10.8, 15.3%: every value lies inside the original's 68% CI. Systematic difference traced after the fact: the original fits the Gaussian by unweighted least squares (curve_fit), ours by Poisson ML; Jao et al. specify neither, so decrements carry a few-percentage-point estimator dependence. Red-end shift reproduced: decrements at the exact DR2 bins in the three reddest strips are 3.0, 3.6, 3.2% (original 2.8-5.2%). Gap-bin locations agree bin-for-bin, including the 2.60-2.65 strip, whose maximum-decrement bin (M_G = 10.046) lies ~0.25 mag off the locus in BOTH analyses; at the locus that strip shows no significant decrement (3.6% [-1.7, 9.0]). Bin-phase and gap-excluded variants reproduce the pattern. Also run on a DR3 analogue of the Lindegren+2018 cleaning (RUWE<1.4, |C*|<3 sigma, vis. periods>8): same pattern."
 }

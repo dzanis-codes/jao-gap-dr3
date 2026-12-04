@@ -42,8 +42,8 @@
   }
  ],
  "method": {
-  "repo": "https://github.com/<owner>/jao-gap-dr3",
-  "commit": "<commit>",
+  "repo": "https://github.com/dzanis-codes/jao-gap-dr3",
+  "commit": "14cbda0cb85435cd0b9b27dba143228e3a56f854",
   "env_lock": "requirements.txt (python 3.12; numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, matplotlib 3.11.2); all seeds fixed in scripts",
   "invocation": "python fetch_gaia.py && python repro_table1.py && python significance.py --selection clean && python significance.py --selection literal && (for s in 101..109: python extra_null_sims.py --seed $s) && python combine_null.py clean && python dipfit.py --selection clean && python dipfit.py --selection literal && python depth_gradient.py --selection clean && python depth_gradient.py --selection literal && python calib_apogee.py && python vtan_robustness.py --selection clean && python figures.py && python make_results.py",
   "dataset_hashes": [
